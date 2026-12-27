@@ -22,8 +22,11 @@ class Akshat:
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
-## 🏆 Competitive coding
+## 🤝 Find me
 <p align="center">
+  <a href="https://www.linkedin.com/in/akshat-kandwal-19903a428">
+    <img src="https://img.shields.io/badge/LinkedIn-Akshat_Kandwal-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
   <a href="https://www.codechef.com/users/akshat_kandwal">
     <img src="https://img.shields.io/badge/CodeChef-akshat__kandwal-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef: akshat_kandwal" />
   </a>
