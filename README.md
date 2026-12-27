@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,100:8A2BE2&height=250&text=AKSHAT%20KANDWAL&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Akshat Kandwal" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,100:8A2BE2&height=250&text=akshatkandwal111-hash&fontSize=40&fontColor=ffffff&animation=twinkling" width="100%" alt="akshatkandwal111-hash" />
 </p>
 
 <p align="center">
@@ -20,6 +20,13 @@ class Akshat:
 ## 🚀 Tech stack
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,git,github,vscode&theme=dark" alt="Tech stack" />
+</p>
+
+## 🏆 Competitive coding
+<p align="center">
+  <a href="https://www.codechef.com/users/akshat_kandwal">
+    <img src="https://img.shields.io/badge/CodeChef-akshat__kandwal-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef: akshat_kandwal" />
+  </a>
 </p>
 
 ## 🔥 My streak
