@@ -35,12 +35,6 @@ class Akshat:
   </a>
 </p>
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshatkandwal111-hash&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatkandwal111-hash&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages" />
-</p>
 
 ## 🔥 GitHub Streak
 
@@ -48,11 +42,6 @@ class Akshat:
   <img src="https://streak-stats.demolab.com/?user=akshatkandwal111-hash&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub streak" />
 </p>
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akshatkandwal111-hash&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00F7FF&height=130&section=footer" width="100%" alt="Footer" />
